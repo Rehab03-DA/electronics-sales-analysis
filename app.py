@@ -7,7 +7,7 @@ st.set_page_config(page_title="Electronics Sales Dashboard",
 
 st.title("Electronics Sales Dashboard")
 
-df = pd.read_excel("xlsx(1).xlsx")
+df = pd.read_excel("xlsx (1).xlsx")
 
 st.subheader("Sales Data")
 st.dataframe(df)
